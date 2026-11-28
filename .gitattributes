@@ -1,1 +1,2 @@
 Windows-x64/36.5.exe filter=lfs diff=lfs merge=lfs -text
+Windows-x64/resources/cloudflared.exe filter=lfs diff=lfs merge=lfs -text
